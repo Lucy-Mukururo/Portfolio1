@@ -95,6 +95,97 @@ html {
     padding: 15px 40px;
 }
 
+<<<<<<< HEAD
+=======
+/* Section spacing */
+.layout_padding{
+    padding: 100px 0;
+}
+
+.services_section,
+.portfolio_section,
+.contact_section{
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.services_taital,
+.portfolio_taital,
+.contact_taital{
+    margin-bottom: 25px;
+}
+
+.services_taital + p{
+    margin-bottom: 50px;
+}
+
+
+.skill-card{
+    padding: 35px;
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+    transition: .3s;
+}
+
+.skill-card:hover{
+    transform: translateY(-8px);
+}
+
+
+.box_main{
+    padding:35px 25px;
+    border-radius:15px;
+    transition:.35s ease;
+    margin-bottom:30px;
+}
+
+.project-card{
+    background:#fff;
+    border-radius:18px;
+    overflow:hidden;
+    transition:.4s ease;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.project-card img{
+    transition:.5s ease;
+}
+
+.project-card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 20px 45px rgba(0,0,0,.18);
+}
+
+.project-card:hover img{
+    transform:scale(1.08);
+}
+
+.project-body{
+    padding:25px;
+}
+
+.project-card .btn{
+    transition:.3s ease;
+}
+
+.project-card:hover .btn{
+    background:#2b7a78;
+    border-color:#2b7a78;
+    transform:scale(1.05);
+}
+
+
+.btn{
+    transition:.3s ease;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+
+>>>>>>> 74baf20 (improved hover effects)
 body {
     margin: 0;
     padding: 0;
